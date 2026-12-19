@@ -1,106 +1,360 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Basic -->
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Master the Market – Beginner's Guide</title>
-  <meta name="description" content="100% free stock market education. Learn chart reading, technical analysis, and risk management. No buy/sell tips. For learning purpose only.">
-  <link rel="canonical" href="https://example.com/">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>𝙏𝙍𝘼𝘿𝙀 𝙒𝙄𝙏𝙃 𝗣𝗔𝗡𝗞𝗔𝗝 𝗕𝗛𝗔𝗥𝗗𝗪𝗔𝗝 - Join Telegram</title>
 
-  <!-- Performance -->
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Google Font: Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Favicons (optional) -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Open Graph -->
-  <meta property="og:title" content="Master the Market – Beginner's Guide">
-  <meta property="og:description" content="Learn charts & risk management. No buy/sell tips. 100% educational.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://example.com/">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1600&auto=format&fit=crop">
-
-  <!-- Minimal CSS (inline for speed) -->
   <style>
-    :root{
-      --bg1:#0c0c1d;
-      --bg2:#1a1a2b;
-      --brand: #00f0ff;
-      --brand-2:#00f0ff;
-      --text:#ffffff;
-      --muted:#b5b5c3;
+    /* 1. Animated Deep Navy-to-Royal-Blue Background */
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: linear-gradient(155deg, #070f1f 0%, #0b2249 48%, #0a4699 100%);
+      background-size: 200% 200%;
+      animation: bgGradientShift 12s ease-in-out infinite alternate;
+      min-height: 100vh;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+      position: relative;
     }
-    *{box-sizing:border-box}
-    html,body{margin:0;padding:0}
-    body{
-      font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
-      color:var(--text);
-      background:
-        linear-gradient(135deg, rgba(0,0,0,.45), rgba(0,0,0,.45)),
-        url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1600&auto=format&fit=crop') no-repeat center/cover fixed;
-      -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
-      min-height:100vh;
+
+    @keyframes bgGradientShift {
+      0% { background-position: 0% 20%; }
+      100% { background-position: 100% 80%; }
     }
-    .container{
-      max-width:520px; margin:0 auto; padding:24px 18px; text-align:center; min-height:100vh; display:flex; flex-direction:column; justify-content:center;
-      backdrop-filter: saturate(130%);
+
+    /* Floating Background Glowing Orbs */
+    .bg-orb {
+      position: fixed;
+      border-radius: 9999px;
+      filter: blur(65px);
+      opacity: 0.35;
+      pointer-events: none;
+      z-index: 0;
+      animation: floatOrb 10s ease-in-out infinite alternate;
     }
-    .badge{display:inline-block; font-size:.78rem; padding:6px 10px; border:1px solid #2a2a3a; border-radius:999px; color:#d6eaff; background:rgba(0,240,255,.08); margin-bottom:14px}
-    h1{font-size:1.9rem; line-height:1.2; margin:6px 0 10px; background:linear-gradient(90deg,var(--brand-2),var(--brand)); -webkit-background-clip:text; background-clip:text; color:transparent;}
-    .sub{font-size:1rem; color:var(--muted); margin:0 auto 16px; max-width:36ch}
-    .pill{
-      display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border-radius:999px; background:rgba(0,255,153,.07); border:1px dashed rgba(0,255,153,.35); color:#d8ffe9; font-size:.9rem; margin:6px 0 18px;
+    .orb-1 {
+      width: 260px;
+      height: 260px;
+      background: #00d2ff;
+      top: -60px;
+      left: -60px;
     }
-    ul.bullets{list-style:none; padding:0; margin:0 0 18px}
-    ul.bullets li{margin:8px 0; color:#e9eef9}
-    .cta{
-      display:inline-block; text-decoration:none; background:var(--brand); color:#041b14; padding:14px 18px; font-weight:700; border-radius:12px; box-shadow:0 0 0 0 rgba(0,255,153,.6); transform:translateZ(0);
-      transition:transform .15s ease;
-      animation:pulse 1.6s infinite;
+    .orb-2 {
+      width: 300px;
+      height: 300px;
+      background: #1de9b6;
+      bottom: -80px;
+      right: -60px;
+      animation-delay: -5s;
     }
-    .cta:active{transform:scale(.98)}
-    @keyframes pulse{
-      0%{box-shadow:0 0 0 0 rgba(0,255,153,.55)}
-      70%{box-shadow:0 0 0 20px rgba(0,255,153,0)}
-      100%{box-shadow:0 0 0 0 rgba(0,255,153,0)}
+
+    @keyframes floatOrb {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(35px, 45px) scale(1.15); }
     }
-    .fineprint{font-size:.86rem; color:var(--muted); margin:18px auto 0; max-width:44ch}
-    .disclaimer{font-size:.78rem; color:#9aa4b2; margin:18px auto 0; max-width:50ch}
-    .safe{display:flex; align-items:center; justify-content:center; gap:8px; margin-top:14px; color:#a1ffd6; font-size:.9rem}
-    .shield{width:18px; height:18px; display:inline-block; border-radius:4px; background:linear-gradient(135deg,#0df,#0f9)}
-    footer{opacity:.8; margin-top:22px; font-size:.78rem; color:#9aa4b2}
+
+    /* 2. Main Dark Navy Card */
+    .main-card {
+      position: relative;
+      z-index: 10;
+      background-color: #0d1524;
+      border-radius: 22px;
+      box-shadow: 0 22px 55px rgba(0, 0, 0, 0.6), 0 0 25px rgba(0, 210, 255, 0.08);
+      border: 1px solid rgba(0, 229, 255, 0.14);
+      animation: cardEntrance 0.75s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes cardEntrance {
+      0% { opacity: 0; transform: translateY(28px) scale(0.96); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    /* 3. Circular Avatar */
+    .avatar-wrapper {
+      animation: avatarFloat 4s ease-in-out infinite;
+    }
+
+    .avatar-ring {
+      border: 3.5px solid #00d2ff;
+      animation: avatarPulse 2.8s infinite ease-in-out;
+    }
+
+    @keyframes avatarFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+
+    @keyframes avatarPulse {
+      0%, 100% {
+        box-shadow: 0 0 15px rgba(0, 210, 255, 0.45), 0 0 0 0 rgba(0, 210, 255, 0.4);
+      }
+      50% {
+        box-shadow: 0 0 26px rgba(0, 229, 255, 0.85), 0 0 0 8px rgba(0, 210, 255, 0);
+      }
+    }
+
+    /* 4. Staggered Fade-In */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(14px);
+      animation: staggerFadeUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes staggerFadeUp {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* 5. CTA Button + Shimmer */
+    .cta-btn {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(90deg, #00e5ff 0%, #00e676 100%);
+      color: #06101e;
+      border-radius: 9999px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      animation: ctaPulse 2.5s infinite ease-in-out;
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-2px) scale(1.02);
+      box-shadow: 0 10px 28px rgba(0, 230, 118, 0.45);
+    }
+
+    .cta-btn:active {
+      transform: scale(0.96);
+    }
+
+    .cta-btn::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(
+        120deg,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0.55) 50%,
+        rgba(255, 255, 255, 0) 100%
+      );
+      transform: skewX(-25deg);
+      animation: shimmerSweep 3.2s infinite ease-in-out;
+    }
+
+    @keyframes shimmerSweep {
+      0% { left: -100%; }
+      45%, 100% { left: 160%; }
+    }
+
+    @keyframes ctaPulse {
+      0%, 100% { box-shadow: 0 6px 20px rgba(0, 229, 255, 0.3); }
+      50% { box-shadow: 0 8px 30px rgba(0, 230, 118, 0.55); }
+    }
+
+    /* 6. Countdown Tick */
+    .tick-pop {
+      animation: tickPop 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    @keyframes tickPop {
+      0% { transform: scale(1.12); color: #38bdf8; }
+      100% { transform: scale(1); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+      .fade-up, .main-card {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
   </style>
 </head>
-<body>
-  <main class="container">
-    <span class="badge">100% Educational • Policy Safe</span>
-    <h1>Master the Market – Beginner's Guide</h1>
-    <p class="sub">Master the basics with beginner-friendly lessons</p>
+<body class="flex items-center justify-center p-4 sm:p-6 antialiased selection:bg-cyan-400 selection:text-slate-950">
 
-    <div class="pill">🚫 No Buy/Sell Tips • ✅ For Learning Purpose Only</div>
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
 
-    <ul class="bullets" aria-label="What you'll learn">
-      <li>• Chart basics & risk rules (no return promises)</li>
-      <li>• How to read trends without speculation</li>
-      <li>• Market discipline & common mistakes</li>
-    </ul>
+  <main class="main-card w-full max-w-[395px] px-6 py-9 sm:px-7 sm:py-10 text-center">
 
-    <!-- CTA goes to a page-specific bridge -->
-    <a class="cta" href="bridge-lp77.html" rel="nofollow">Start Learning</a>
+    <!-- Profile Picture -->
+    <div class="flex justify-center mb-6 fade-up" style="animation-delay: 0.1s;">
+      <div class="avatar-wrapper">
+        <div class="w-[116px] h-[116px] rounded-full overflow-hidden avatar-ring bg-slate-800">
+          <img
+            id="profile-img"
+            src=""
+            alt="TRADE WITH PANKAJ BHARDWAJ"
+            class="w-full h-full object-cover object-center"
+          />
+        </div>
+      </div>
+    </div>
 
-    <div class="safe"><span class="shield" aria-hidden="true"></span> Ad Policy Friendly Content</div>
+    <!-- Channel Heading -->
+    <h1 id="channel-title" class="fade-up text-white font-bold text-[21px] sm:text-[22px] tracking-[0.4px] mb-6 leading-snug" style="animation-delay: 0.2s;">
+      𝙏𝙍𝘼𝘿𝙀 𝙒𝙄𝙏𝙃 𝗣𝗔𝗡𝗞𝗔𝗝 𝗕𝗛𝗔𝗥𝗗𝗪𝗔𝗝
+    </h1>
 
-    <p class="fineprint">We focus on concepts & frameworks suitable for beginners.</p>
-    <p class="disclaimer"><em>This website is for educational purposes only. We do not provide investment, trading, or financial advice.</em></p>
+    <!-- Primary CTA 1 -->
+    <div class="fade-up mb-7" style="animation-delay: 0.3s;">
+      <a
+        href="#"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="telegram-link cta-btn block w-full py-[15px] px-6 font-bold text-[17px] tracking-tight cursor-pointer no-underline"
+      >
+        Join Telegram
+      </a>
+    </div>
 
-    <footer>© <span id="y"></span> Market Basics Learning Hub</footer>
+    <!-- Feature Highlights -->
+    <div class="space-y-3.5 text-white text-[14.5px] sm:text-[15px] font-medium mb-7">
+      <div class="fade-up flex items-center justify-center gap-2 tracking-wide" style="animation-delay: 0.38s;">
+        <span class="text-base leading-none" aria-hidden="true">📊</span>
+        <span>NIFTY &nbsp;&bull;&nbsp; BANKNIFTY &nbsp;&bull;&nbsp; SENSEX</span>
+      </div>
+      <div class="fade-up flex items-center justify-center gap-2 tracking-wide" style="animation-delay: 0.46s;">
+        <span class="text-base leading-none" aria-hidden="true">✅</span>
+        <span>DAILY CALLS AVAILABLE</span>
+      </div>
+      <div class="fade-up flex items-center justify-center gap-2" style="animation-delay: 0.54s;">
+        <span class="text-base leading-none" aria-hidden="true">⭐</span>
+        <span>95% Accuracy</span>
+      </div>
+      <div class="fade-up flex items-center justify-center gap-2" style="animation-delay: 0.62s;">
+        <span class="text-base leading-none" aria-hidden="true">🎯</span>
+        <span>6+ Years Experience</span>
+      </div>
+    </div>
+
+    <!-- Primary CTA 2 -->
+    <div class="fade-up mb-7" style="animation-delay: 0.7s;">
+      <a
+        href="#"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="telegram-link cta-btn block w-full py-[15px] px-6 font-bold text-[17px] tracking-tight cursor-pointer no-underline"
+      >
+        Join Telegram
+      </a>
+    </div>
+
+    <!-- Countdown + Controls -->
+    <div class="fade-up mb-5 flex flex-col items-center justify-center gap-1" style="animation-delay: 0.78s;">
+      <p id="countdown-text" role="timer" aria-live="polite" class="text-slate-400 font-bold text-[16px] select-none">
+        Redirecting in 11s...
+      </p>
+      <button
+        id="toggle-timer-btn"
+        type="button"
+        class="text-[11px] text-slate-500 hover:text-cyan-400 transition-colors cursor-pointer underline underline-offset-2"
+      >
+        Pause timer
+      </button>
+    </div>
+
+    <!-- Disclaimer -->
+    <footer class="fade-up text-[#94a3b8] text-[11.5px] leading-[1.5] max-w-[310px] mx-auto" style="animation-delay: 0.85s;">
+      Disclaimer: This is for educational purposes only.<br />
+      We are not SEBI registered.
+    </footer>
+
   </main>
 
   <script>
-    document.getElementById('y').textContent = new Date().getFullYear();
+    const CONFIG = {
+      channelTitle: "𝙏𝙍𝘼𝘿𝙀 𝙒𝙄𝙏𝙃 𝗣𝗔𝗡𝗞𝗔𝗝 𝗕𝗛𝗔𝗥𝗗𝗪𝗔𝗝",
+      telegramUrl: "https://t.me/tera_usernam",
+      profileImageUrl: "https://images.unsplash.com/photo-1556157382-97eda2d62296?auto=format&fit=crop&w=400&q=80",
+      fallbackImageUrl: "https://placehold.co/240x240/0d1526/00e5ff?text=PANKAJ",
+      countdownSeconds: 11,
+      enableAutoRedirect: true
+    };
+
+    // Hydrate DOM from single source of truth
+    document.title = `${CONFIG.channelTitle} - Join Telegram`;
+    document.getElementById('channel-title').textContent = CONFIG.channelTitle;
+
+    const profileImg = document.getElementById('profile-img');
+    profileImg.alt = CONFIG.channelTitle;
+    profileImg.addEventListener('error', () => {
+      if (profileImg.src !== CONFIG.fallbackImageUrl) {
+        profileImg.src = CONFIG.fallbackImageUrl;
+      }
+    }, { once: true });
+    profileImg.src = CONFIG.profileImageUrl || CONFIG.fallbackImageUrl;
+
+    let timeLeft = Math.max(1, Number(CONFIG.countdownSeconds) || 11);
+    let isPaused = false;
+    let hasRedirected = false;
+
+    const countdownEl = document.getElementById('countdown-text');
+    const toggleBtn = document.getElementById('toggle-timer-btn');
+
+    function stopTimer(message) {
+      clearInterval(timer);
+      countdownEl.textContent = message;
+      toggleBtn.style.display = 'none';
+    }
+
+    document.querySelectorAll('.telegram-link').forEach((btn) => {
+      btn.href = CONFIG.telegramUrl;
+      btn.addEventListener('click', () => {
+        hasRedirected = true;
+        stopTimer('Opened Telegram in a new tab.');
+      });
+    });
+
+    countdownEl.textContent = CONFIG.enableAutoRedirect
+      ? `Redirecting in ${timeLeft}s...`
+      : `Auto-redirect disabled (${timeLeft}s)`;
+
+    if (!CONFIG.enableAutoRedirect) {
+      toggleBtn.style.display = 'none';
+    }
+
+    toggleBtn.addEventListener('click', () => {
+      if (hasRedirected) return;
+      isPaused = !isPaused;
+      toggleBtn.textContent = isPaused ? 'Resume timer' : 'Pause timer';
+      countdownEl.textContent = isPaused
+        ? `Paused at ${timeLeft}s`
+        : `Redirecting in ${timeLeft}s...`;
+    });
+
+    const timer = setInterval(() => {
+      if (!CONFIG.enableAutoRedirect || isPaused || hasRedirected) return;
+
+      timeLeft -= 1;
+
+      countdownEl.classList.remove('tick-pop');
+      void countdownEl.offsetWidth;
+      countdownEl.classList.add('tick-pop');
+
+      if (timeLeft > 0) {
+        countdownEl.textContent = `Redirecting in ${timeLeft}s...`;
+      } else {
+        hasRedirected = true;
+        stopTimer('Redirecting now...');
+        if (CONFIG.telegramUrl) {
+          window.location.assign(CONFIG.telegramUrl);
+        }
+      }
+    }, 1000);
   </script>
 </body>
 </html>
