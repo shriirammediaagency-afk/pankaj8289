@@ -14,7 +14,6 @@
   <script src="https://cdn.tailwindcss.com"></script>
 
   <style>
-    /* 1. Animated Deep Navy-to-Royal-Blue Background */
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       background: linear-gradient(155deg, #070f1f 0%, #0b2249 48%, #0a4699 100%);
@@ -32,7 +31,6 @@
       100% { background-position: 100% 80%; }
     }
 
-    /* Floating Background Glowing Orbs */
     .bg-orb {
       position: fixed;
       border-radius: 9999px;
@@ -63,7 +61,6 @@
       100% { transform: translate(35px, 45px) scale(1.15); }
     }
 
-    /* 2. Main Dark Navy Card */
     .main-card {
       position: relative;
       z-index: 10;
@@ -79,7 +76,6 @@
       100% { opacity: 1; transform: translateY(0) scale(1); }
     }
 
-    /* 3. Circular Avatar */
     .avatar-wrapper {
       animation: avatarFloat 4s ease-in-out infinite;
     }
@@ -103,7 +99,6 @@
       }
     }
 
-    /* 4. Staggered Fade-In */
     .fade-up {
       opacity: 0;
       transform: translateY(14px);
@@ -114,7 +109,6 @@
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* 5. CTA Button + Shimmer */
     .cta-btn {
       position: relative;
       overflow: hidden;
@@ -161,7 +155,6 @@
       50% { box-shadow: 0 8px 30px rgba(0, 230, 118, 0.55); }
     }
 
-    /* 6. Countdown Tick */
     .tick-pop {
       animation: tickPop 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
     }
@@ -279,13 +272,13 @@
     const CONFIG = {
       channelTitle: "𝙏𝙍𝘼𝘿𝙀 𝙒𝙄𝙏𝙃 𝗣𝗔𝗡𝗞𝗔𝗝 𝗕𝗛𝗔𝗥𝗗𝗪𝗔𝗝",
       telegramUrl: "https://t.me/+zpWHjcmi5mI3OTM1",
-      profileImageUrl: "https://images.unsplash.com/photo-1556157382-97eda2d62296?auto=format&fit=crop&w=400&q=80",
+      // Apni image ka direct URL ya relative path yahan dalein (e.g. "pankaj%20ji.jpg" ya "https://.../photo.jpg")
+      profileImageUrl: "pankaj%20ji.jpg",
       fallbackImageUrl: "https://placehold.co/240x240/0d1526/00e5ff?text=PANKAJ",
       countdownSeconds: 11,
       enableAutoRedirect: true
     };
 
-    // Hydrate DOM from single source of truth
     document.title = `${CONFIG.channelTitle} - Join Telegram`;
     document.getElementById('channel-title').textContent = CONFIG.channelTitle;
 
